@@ -180,3 +180,17 @@ npm run preview   # 本地预览构建产物
 - **v1.0.0** 完成看板、话题列表、话题详情、深度分析、平台对比五大模块与 8 个后端接口
 - 修复局域网 IP 访问时接口被 PNA 策略拦截的问题（改为相对路径 + Vite 代理）
 - 新增 `npm start` 一键启动脚本，补充项目截图与文档
+
+## 十、GitHub 仓库
+
+仓库地址：<https://github.com/muhy520/social-opinion-dashboard>
+
+### 仓库首页
+
+![GitHub 仓库首页](screenshots/github-repo.png)
+
+### 提交记录
+
+项目按功能模块分阶段提交，持续迭代更新。
+
+![GitHub 提交记录](screenshots/github-commits.png)
