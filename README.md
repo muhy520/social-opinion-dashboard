@@ -189,6 +189,10 @@ npm run preview   # 本地预览构建产物
 
 ![GitHub 仓库首页](screenshots/github-repo.png)
 
+### 仓库文件列表
+
+![GitHub 仓库文件列表](screenshots/github-files.png)
+
 ### 提交记录
 
 项目按功能模块分阶段提交，持续迭代更新。
